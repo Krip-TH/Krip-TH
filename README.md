@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/Krip-TH-Motion.gif" alt="Krip-TH — AI &amp; Design · Graphic Design · UI/UX · App Design" width="100%">
+</p>
+
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Krip Topongkasem
 =========================================================================================================================================
 
