@@ -13,14 +13,17 @@ I'm looking for an internship in **Data Science**, **Business Analysis**, or **S
 
 ## Selected Projects
 
+**[Vault-Mutistore](https://github.com/Krip-TH/Vault-Mutistore)**<br>
+Six stores reported inventory in different formats. I helped define a shared product format and connected ImperialWood's API to our team's marketplace.
+
+**[ImperialWood](https://github.com/Krip-TH/ImperialWood-Mobile-App)**<br>
+I added an inventory report to help store managers spot products running low. It uses k-means clustering to group products by stock level.
+
+**[PurrPetCare-web](https://github.com/Wanwisa2548/PurrPetCare-web)**<br>
+I redesigned the pet profiles in our team's booking app so owners can start a boarding or grooming reservation directly from each pet's profile.
+
 **[FinSight-AI](https://github.com/Krip-TH/FinSight-AI)**<br>
 I built a prototype that uses Gemini to compare financial reports. Readers can check each comparison against the original PDF pages.
-
-**[HR & Salary Analytics](https://github.com/Krip-TH/Std6730202025IPFinal2026)**<br>
-To see what an average salary can hide, I used k-means clustering to group salaries into three tiers and charted them on an HR dashboard.
-
-**[VAULT Marketplace](https://github.com/Krip-TH/Vault-Mutistore)**<br>
-Six stores reported inventory in different formats. I helped define a shared product format and connected ImperialWood's API to our team's marketplace.
 
 ### Tools I use
 
